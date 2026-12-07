@@ -1,0 +1,6 @@
+{
+  "appId": "com.ditto.theisland",
+  "appName": "The Island",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
