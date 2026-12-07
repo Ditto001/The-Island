@@ -1,0 +1,2 @@
+- name: Copilot Release Notes
+  uses: github/copilot-release-notes@v1.0.2
