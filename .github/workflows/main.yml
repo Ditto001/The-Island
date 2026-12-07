@@ -1,0 +1,2 @@
+- name: GitHub Copilot Action
+  uses: mvkaran/gh-copilot@v1.0.0
