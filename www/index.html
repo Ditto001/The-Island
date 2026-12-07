@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#171a1f">
+  <meta name="description" content="Pimpin sebuah negara kepulauan. Setiap keputusan punya konsekuensi.">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+  <title>The Island — Simulator Pemerintahan</title>
+</head>
+<body>
+  <main class="layout">
+    <aside class="cabinet" aria-label="Kondisi negara">
+      <div class="brand"><div class="seal" aria-hidden="true">TI</div><div><span class="kicker">PRESIDEN PULAU</span><h1>The Island</h1></div></div>
+      <div class="week"><span>MINGGU <b id="week">1</b> / 5</span><div class="track"><i id="progress"></i></div></div>
+      <div class="metrics">
+        <div class="metric"><span>Dukungan publik</span><b id="support">52%</b><meter id="supportMeter" min="0" max="100" value="52"></meter></div>
+        <div class="metric"><span>Ekonomi</span><b id="economy">48%</b><meter id="economyMeter" min="0" max="100" value="48"></meter></div>
+        <div class="metric"><span>Stabilitas</span><b id="stability">55%</b><meter id="stabilityMeter" min="0" max="100" value="55"></meter></div>
+        <div class="metric treasury"><span>Kas negara</span><b><span id="budget">100</span> jt</b></div>
+      </div>
+      <button id="restart" class="restart" type="button">Mulai ulang</button>
+    </aside>
+    <section class="game" aria-live="polite">
+      <header class="headline"><div><p class="kicker" id="chapter">SIDANG KABINET PERTAMA</p><h2 id="title">Siapa yang akan Anda lindungi?</h2></div><div class="flag" aria-hidden="true">✦</div></header>
+      <div class="scene">
+        <div class="portrait" aria-hidden="true"><div class="portrait-halo"></div><div class="person"><i class="hair"></i><i class="face"></i><i class="suit"></i></div></div>
+        <div class="speaker"><span id="role">Menteri Keuangan</span><b id="name">Lena Arcel</b></div>
+      </div>
+      <article class="decision"><p id="question"></p><div id="choices" class="choices"></div></article>
+    </section>
+  </main>
+  <dialog id="report"><p class="kicker">LAPORAN MINGGUAN</p><h2 id="reportTitle"></h2><p id="reportText"></p><button id="continue" type="button">Lanjutkan</button></dialog>
+  <script src="game.js"></script>
+</body>
+</html>
